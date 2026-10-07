@@ -8,7 +8,18 @@ Desde janeiro de 2026 desenvolvo sites como freelancer, com cerca de 20 projetos
 
 ---
 
-### 🚀 Projeto em destaque
+### 🚀 Projetos em destaque
+
+**[Radar de Estágios](https://github.com/agnaldoteixeira338-code/radar-estagios)**: coleta vagas de estágio todos os dias e mostra, para cada pessoa cadastrada, a nota de compatibilidade de cada vaga com o perfil dela, explicando o motivo.
+[Site no ar](https://radar-estagios.onrender.com)
+
+- API REST em **Node.js + TypeScript + Express** e painel em **React + TypeScript**
+- Coletor em **Python** rodando todo dia no **GitHub Actions**, salvando no **PostgreSQL** sem duplicar vagas
+- Nota de 0 a 100 por regras: o que a pessoa tem, o que falta, formatura, inglês e modalidade
+- Segurança: **JWT + bcrypt**, limite de tentativas, CORS restrito e cabeçalhos de segurança (CSP)
+- **LGPD**: a pessoa baixa os próprios dados e exclui a conta pelo painel
+- **286 testes automatizados** (Jest, Vitest, pytest) e CI a cada envio
+- Deploy: **Render** (API + painel) e **Neon** (banco)
 
 **[FIDELI+](https://github.com/agnaldoteixeira338-code/fideliplus)**: sistema de fidelização de clientes para comércios.
 [Demo ao vivo](https://fideli-client.onrender.com)
@@ -24,6 +35,7 @@ Desde janeiro de 2026 desenvolvo sites como freelancer, com cerca de 20 projetos
 ### 🛠️ Tecnologias
 
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
 ![React](https://img.shields.io/badge/React-61DAFB?style=flat&logo=react&logoColor=black)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat&logo=node.js&logoColor=white)
 ![Express](https://img.shields.io/badge/Express-000000?style=flat&logo=express&logoColor=white)
@@ -32,6 +44,7 @@ Desde janeiro de 2026 desenvolvo sites como freelancer, com cerca de 20 projetos
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat&logo=githubactions&logoColor=white)
 ![n8n](https://img.shields.io/badge/n8n-EA4B71?style=flat&logo=n8n&logoColor=white)
 ![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat&logo=figma&logoColor=white)
 
