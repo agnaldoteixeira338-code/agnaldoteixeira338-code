@@ -10,6 +10,17 @@ Desde janeiro de 2026 desenvolvo sites como freelancer, com cerca de 20 projetos
 
 ### 🚀 Projetos em destaque
 
+**[Turbo Mais](https://github.com/agnaldoteixeira338-code/turbo-mais)**: painel de investimentos com cotações reais, alertas em tempo real e simulador de rendimentos com as taxas do Banco Central.
+[Demo ao vivo](https://turbo-mais.vercel.app) (sem cadastro: "Entrar como visitante") · [API (Swagger)](https://turbo-mais-api.onrender.com/api/docs)
+
+- Front-end em **React** e API em **Node.js + Express** com **Clean Architecture**
+- **PostgreSQL** e **Redis** (cache, filas com retry e *dead letter queue*, WebSocket em tempo real)
+- Segurança: **JWT com refresh token rotativo**, **2FA** por e-mail, CSP, CSRF e limite de tentativas
+- **270+ testes automatizados** (unitários, integração, E2E, contrato e carga)
+- **CI/CD** no GitHub Actions com deploy automático e rollback; **Docker**, CodeQL e Dependabot
+- Problemas reais de produção diagnosticados e documentados em ADRs
+- Deploy: **Vercel** (front), **Render** (API), **Neon** (banco) e **Upstash** (Redis)
+
 **[Radar de Estágios](https://github.com/agnaldoteixeira338-code/radar-estagios)**: coleta vagas de estágio todos os dias e mostra, para cada pessoa cadastrada, a nota de compatibilidade de cada vaga com o perfil dela, explicando o motivo.
 [Site no ar](https://radar-estagios.onrender.com)
 
@@ -40,6 +51,8 @@ Desde janeiro de 2026 desenvolvo sites como freelancer, com cerca de 20 projetos
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat&logo=node.js&logoColor=white)
 ![Express](https://img.shields.io/badge/Express-000000?style=flat&logo=express&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat&logo=redis&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white)
